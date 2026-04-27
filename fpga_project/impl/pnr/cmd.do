@@ -1,0 +1,23 @@
+-d E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\impl\gwsynthesis\fpga_project.vg
+-p GW5AST-138B-FCPBGA676A-2
+-pn GW5AST-LV138FPG676AC2/I1
+-cst E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\top.cst
+-cfg E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\impl\pnr\device.cfg
+-sdc E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\top.sdc
+-bit
+-tr
+-ph
+-timing
+-ireg_not_in_iob
+-oreg_not_in_iob
+-ioreg_not_in_iob
+-cst_error
+-convert_sdp32_36_to_sdp16_18
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000
+-enable_dsrm 0
+-csr E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/serdes.csr

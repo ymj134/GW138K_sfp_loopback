@@ -1,0 +1,366 @@
+[
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/apb2local.v",
+  "InstLine" : 24,
+  "InstName" : "apb2local",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/apb2local.v",
+  "ModuleLine" : 24,
+  "ModuleName" : "apb2local"
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top/fifo_top.v",
+  "InstLine" : 697,
+  "InstName" : "fifo_top",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top/fifo_top.v",
+  "ModuleLine" : 697,
+  "ModuleName" : "fifo_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top/fifo_top.v",
+    "InstLine" : 724,
+    "InstName" : "fifo_inst",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top/fifo_top.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "~fifo.fifo_top"
+   }
+  ]
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx565/fifo_top_rx565.v",
+  "InstLine" : 699,
+  "InstName" : "fifo_top_rx565",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx565/fifo_top_rx565.v",
+  "ModuleLine" : 699,
+  "ModuleName" : "fifo_top_rx565",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx565/fifo_top_rx565.v",
+    "InstLine" : 726,
+    "InstName" : "fifo_inst",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx565/fifo_top_rx565.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "~fifo.fifo_top_rx565"
+   }
+  ]
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/frame_check.v",
+  "InstLine" : 7,
+  "InstName" : "frame_check",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/frame_check.v",
+  "ModuleLine" : 7,
+  "ModuleName" : "frame_check"
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/frame_gen.v",
+  "InstLine" : 6,
+  "InstName" : "frame_gen",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/frame_gen.v",
+  "ModuleLine" : 6,
+  "ModuleName" : "frame_gen"
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/ll_to_axi_reg.v",
+  "InstLine" : 4,
+  "InstName" : "ll_to_axi_reg",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/ll_to_axi_reg.v",
+  "ModuleLine" : 4,
+  "ModuleName" : "ll_to_axi_reg"
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/local2reg.v",
+  "InstLine" : 24,
+  "InstName" : "local2reg",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/local2reg.v",
+  "ModuleLine" : 24,
+  "ModuleName" : "local2reg"
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+  "InstLine" : 37,
+  "InstName" : "top",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+  "ModuleLine" : 37,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 477,
+    "InstName" : "u_Gowin_PLL",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll/gowin_pll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 492,
+    "InstName" : "u_sys_reset_gen",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/reset_gen.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "reset_gen"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 499,
+    "InstName" : "u_pixel_pll",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll_pixel/gowin_pll_pixel.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "Gowin_PLL_pixel",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll_pixel/gowin_pll_pixel.v",
+      "InstLine" : 21,
+      "InstName" : "u_pll",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll_pixel/gowin_pll_pixel_mod.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "Gowin_PLL_pixel_MOD"
+     },
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll_pixel/gowin_pll_pixel.v",
+      "InstLine" : 32,
+      "InstName" : "u_pll_init",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/pll_init.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "PLL_INIT"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 508,
+    "InstName" : "u_pixel_reset_gen",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/reset_gen.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "reset_gen"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 525,
+    "InstName" : "adv7513_iic_init_inst0",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/adv7513_iic_init.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "adv7513_iic_init"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 540,
+    "InstName" : "I2C_MASTER_Top_inst0",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/i2c_master/i2c_master.v",
+    "ModuleLine" : 955,
+    "ModuleName" : "I2C_MASTER_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/i2c_master/i2c_master.v",
+      "InstLine" : 998,
+      "InstName" : "u_i2c_master",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/i2c_master/i2c_master.v",
+      "ModuleLine" : 11,
+      "ModuleName" : "~i2c_master.I2C_MASTER_Top"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 555,
+    "InstName" : "testpattern_inst0",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/testpattern.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "testpattern"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 587,
+    "InstName" : "u_SerDes_Top",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/serdes.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "SerDes_Top",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/serdes.v",
+      "InstLine" : 444,
+      "InstName" : "RoraLink_8B10B_Top_inst",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/roralink_8b10b/roralink_8b10b.v",
+      "ModuleLine" : 5415,
+      "ModuleName" : "RoraLink_8B10B_Top",
+      "SubInsts" : [
+       {
+        "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/roralink_8b10b/roralink_8b10b.v",
+        "InstLine" : 5522,
+        "InstName" : "u_RoraLink_8B10B_Core",
+        "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/roralink_8b10b/roralink_8b10b.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "~RoraLink_8B10B_Core.RoraLink_8B10B_Top"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 619,
+    "InstName" : "u_video_symbol_packer_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/video_symbol_packer_v1.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "video_symbol_packer_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 644,
+    "InstName" : "u_uart_rx_byte_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_rx_byte_v1.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "uart_rx_byte_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 658,
+    "InstName" : "u_uart_word_packer_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_word_packer_v1.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "uart_word_packer_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 683,
+    "InstName" : "u_stream_mux_qos_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/stream_mux_qos_v1.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "stream_mux_qos_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 713,
+    "InstName" : "u_stream_demux_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/stream_demux_v1.v",
+    "ModuleLine" : 17,
+    "ModuleName" : "stream_demux_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 739,
+    "InstName" : "u_video_symbol_unpacker_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/video_symbol_unpacker_v1.v",
+    "ModuleLine" : 19,
+    "ModuleName" : "video_symbol_unpacker_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 766,
+    "InstName" : "u_uart_word_unpacker_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_word_unpacker_v1.v",
+    "ModuleLine" : 18,
+    "ModuleName" : "uart_word_unpacker_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 815,
+    "InstName" : "u_uart_line_parser_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_line_parser_v1.v",
+    "ModuleLine" : 15,
+    "ModuleName" : "uart_line_parser_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 836,
+    "InstName" : "u_demo_ctrl_fsm_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/demo_ctrl_fsm_v1.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "demo_ctrl_fsm_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 873,
+    "InstName" : "u_uart_resp_formatter_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_resp_formatter_v1.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "uart_resp_formatter_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 900,
+    "InstName" : "u_uart_tx_byte_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_tx_byte_v1.v",
+    "ModuleLine" : 6,
+    "ModuleName" : "uart_tx_byte_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 1024,
+    "InstName" : "u_osd_menu_overlay_v1",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/osd_menu_overlay_v1.v",
+    "ModuleLine" : 25,
+    "ModuleName" : "osd_menu_overlay_v1",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/osd_menu_overlay_v1.v",
+      "InstLine" : 195,
+      "InstName" : "u_font_rom_8x16_v1",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/font_rom_8x16_v1.v",
+      "ModuleLine" : 19,
+      "ModuleName" : "font_rom_8x16_v1"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 1192,
+    "InstName" : "u_fifo_top_tx36x4096",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_tx36x4096/fifo_top_tx36x4096.v",
+    "ModuleLine" : 1048,
+    "ModuleName" : "fifo_top_tx36x4096",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_tx36x4096/fifo_top_tx36x4096.v",
+      "InstLine" : 1077,
+      "InstName" : "fifo_inst",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_tx36x4096/fifo_top_tx36x4096.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "~fifo.fifo_top_tx36x4096"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 1209,
+    "InstName" : "u_fifo_top_rx36x4096",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx36x4096/fifo_top_rx36x4096.v",
+    "ModuleLine" : 1021,
+    "ModuleName" : "fifo_top_rx36x4096",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx36x4096/fifo_top_rx36x4096.v",
+      "InstLine" : 1048,
+      "InstName" : "fifo_inst",
+      "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx36x4096/fifo_top_rx36x4096.v",
+      "ModuleLine" : 13,
+      "ModuleName" : "~fifo.fifo_top_rx36x4096"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 1231,
+    "InstName" : "u_tx_ctrl_fifo",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/sync_fifo_fwft_v1.v",
+    "ModuleLine" : 5,
+    "ModuleName" : "sync_fifo_fwft_v1"
+   },
+   {
+    "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+    "InstLine" : 1253,
+    "InstName" : "u_rx_ctrl_fifo",
+    "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/sync_fifo_fwft_v1.v",
+    "ModuleLine" : 5,
+    "ModuleName" : "sync_fifo_fwft_v1"
+   }
+  ]
+ },
+ {
+  "InstFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_cmd_decoder_v2.v",
+  "InstLine" : 25,
+  "InstName" : "uart_cmd_decoder_v2",
+  "ModuleFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_cmd_decoder_v2.v",
+  "ModuleLine" : 25,
+  "ModuleName" : "uart_cmd_decoder_v2"
+ }
+]

@@ -1,0 +1,157 @@
+{
+ "Device" : "GW5AST-138B",
+ "Files" : [
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/adv7513_iic_init.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/apb2local.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/axi_to_ll_reg.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/demo_ctrl_fsm_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top/fifo_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx36x4096/fifo_top_rx36x4096.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_rx565/fifo_top_rx565.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/fifo_top_tx36x4096/fifo_top_tx36x4096.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/font_rom_8x16_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/frame_check.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/frame_gen.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll/gowin_pll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll_pixel/gowin_pll_pixel.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/gowin_pll_pixel/gowin_pll_pixel_mod.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/i2c_master/i2c_master.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/ll_to_axi_reg.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/local2reg.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/osd_menu_overlay_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/pll_init.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/reset_gen.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/roralink_8b10b/roralink_8b10b.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/serdes/serdes.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/stream_demux_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/stream_mux_qos_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/sync_fifo_fwft_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/testpattern.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_cmd_decoder_v2.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_line_parser_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_resp_formatter_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_rx_byte_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_tx_byte_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_word_packer_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/uart_word_unpacker_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/video_symbol_packer_v1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/src/video_symbol_unpacker_v1.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "E:/ymj_project/serdes/GW138K_sfp_loopback/fpga_project/impl/temp/rtl_parser.result",
+ "Top" : "top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

@@ -1,0 +1,550 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//ENhttp://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<title>Power Analysis Report</title>
+<style type="text/css">
+body { font-family: Verdana, Arial, sans-serif; font-size: 12px; }
+div#main_wrapper { width: 100%; }
+div#content { margin-left: 350px; margin-right: 30px; }
+div#catalog_wrapper {position: fixed; top: 30px; width: 350px; float: left; }
+div#catalog ul { list-style-type: none; }
+div#catalog li { text-align: left; list-style-type:circle; color: #0084ff; margin-top: 3px; margin-bottom: 3px; }
+div#catalog a { display:inline-block; text-decoration: none; color: #0084ff; font-weight: bold; padding: 3px; }
+div#catalog a:visited { color: #0084ff; }
+div#catalog a:hover { color: #fff; background: #0084ff; }
+hr { margin-top: 30px; margin-bottom: 30px; }
+h1, h3 { text-align: center; }
+h1 {margin-top: 50px; }
+table, th, td {white-space:pre;  border: 1px solid #aaa; }
+table { border-collapse:collapse; margin-top: 10px; margin-bottom: 20px; width: 100%; }
+th, td { padding: 5px 5px 5px 5px; }
+th { color: #fff; font-weight: bold; background-color: #0084ff; }
+table.summary_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.thermal_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.Configure_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.detail_table th.label {  min-width: 8%; width: 8%; }
+</style>
+</head>
+<body>
+<div id="main_wrapper">
+<div id="catalog_wrapper">
+<div id="catalog">
+<ul>
+<li><a href="#Message" style=" font-size: 16px;">Power Messages</a>
+<ul>
+<li><a href="#Configure_Info" style=" font-size: 14px;">Configure Information</a></li>
+</ul>
+</li>
+<li><a href="#Summary" style=" font-size: 16px;">Power Summary</a>
+<ul>
+<li><a href="#Power_Info" style=" font-size: 14px;">Power Information</a></li>
+<li><a href="#Thermal_Info" style=" font-size: 14px;">Thermal Information</a></li>
+<li><a href="#Supply_Summary" style=" font-size: 14px;">Supply Information</a></li>
+</ul>
+</li>
+<li><a href="#Detail" style=" font-size: 16px;">Power Details</a>
+<ul>
+<li><a href="#By_Block_Type" style=" font-size: 14px;">Power By Block Type</a></li>
+<li><a href="#By_Hierarchy" style=" font-size: 14px;">Power By Hierarchy</a></li>
+<li><a href="#By_Clock_Domain" style=" font-size: 14px;">Power By Clock Domain</a></li>
+</ul>
+</li>
+</ul>
+</div><!-- catalog -->
+</div><!-- catalog_wrapper -->
+<div id="content">
+<h1><a name="Message">Power Messages</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Report Title</td>
+<td>Power Analysis Report</td>
+</tr>
+<tr>
+<td class="label">Design File</td>
+<td>E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\impl\gwsynthesis\fpga_project.vg</td>
+</tr>
+<tr>
+<td class="label">Physical Constraints File</td>
+<td>E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\top.cst</td>
+</tr>
+<tr>
+<td class="label">Timing Constraints File</td>
+<td>E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\top.sdc</td>
+</tr>
+<tr>
+<td class="label">Tool Version</td>
+<td>V1.9.12 (64-bit)</td>
+</tr>
+<tr>
+<td class="label">Part Number</td>
+<td>GW5AST-LV138FPG676AC2/I1</td>
+</tr>
+<tr>
+<td class="label">Device</td>
+<td>GW5AST-138</td>
+</tr>
+<tr>
+<td class="label">Device Version</td>
+<td>B</td>
+</tr>
+<tr>
+<td class="label">Created Time</td>
+<td>Mon Apr 20 18:34:34 2026
+</td>
+</tr>
+<tr>
+<td class="label">Legal Announcement</td>
+<td>Copyright (C)2014-2025 Gowin Semiconductor Corporation. All rights reserved.</td>
+</tr>
+</table>
+<h2><a name="Configure_Info">Configure Information:</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label">Grade</td>
+<td>Commercial</td>
+</tr>
+<tr>
+<td class="label">Process</td>
+<td>Typical</td>
+</tr>
+<tr>
+<td class="label">Ambient Temperature</td>
+<td>25.000
+</tr>
+<tr>
+<td class="label">Use Custom Theta JA</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Heat Sink</td>
+<td>None</td>
+</tr>
+<tr>
+<td class="label">Air Flow</td>
+<td>LFM_0</td>
+</tr>
+<tr>
+<td class="label">Use Custom Theta SA</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Board Thermal Model</td>
+<td>None</td>
+</tr>
+<tr>
+<td class="label">Use Custom Theta JB</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Related Vcd File</td>
+<td></td>
+</tr>
+<tr>
+<td class="label">Related Saif File</td>
+<td></td>
+</tr>
+<tr>
+<td class="label">Filter Glitches</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Default IO Toggle Rate</td>
+<td>0.125</td>
+</tr>
+<tr>
+<td class="label">Default Remain Toggle Rate</td>
+<td>0.125</td>
+</tr>
+</table>
+<h1><a name="Summary">Power Summary</a></h1>
+<h2><a name="Power_Info">Power Information:</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label">Total Power (mW)</td>
+<td>221.344</td>
+</tr>
+<tr>
+<td class="label">Quiescent Power (mW)</td>
+<td>126.094</td>
+</tr>
+<tr>
+<td class="label">Dynamic Power (mW)</td>
+<td>95.250</td>
+</tr>
+</table>
+<h2><a name="Thermal_Info">Thermal Information:</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label">Junction Temperature</td>
+<td>27.705</td>
+</tr>
+<tr>
+<td class="label">Theta JA</td>
+<td>12.222</td>
+</tr>
+<tr>
+<td class="label">Max Allowed Ambient Temperature</td>
+<td>82.295</td>
+</tr>
+</table>
+<h2><a name="Supply_Summary">Supply Information:</a></h2>
+<table class="summary_table">
+<tr>
+<th class="label">Voltage Source</th>
+<th class="label">Voltage</th>
+<th class="label">Dynamic Current(mA)</th>
+<th class="label">Quiescent Current(mA)</th>
+<th class="label">Power(mW)</th>
+</tr>
+<tr>
+<td>VCC</td>
+<td>0.900</td>
+<td>99.601</td>
+<td>100.065</td>
+<td>179.700</td>
+</tr>
+<tr>
+<td>VCCX</td>
+<td>1.800</td>
+<td>1.098</td>
+<td>9.000</td>
+<td>18.177</td>
+</tr>
+<tr>
+<td>VCCIO33</td>
+<td>3.300</td>
+<td>1.101</td>
+<td>3.829</td>
+<td>16.268</td>
+</tr>
+<tr>
+<td>VCCLDO</td>
+<td>1.200</td>
+<td>0.000</td>
+<td>6.000</td>
+<td>7.200</td>
+</tr>
+</table>
+<h1><a name="Detail">Power Details</a></h1>
+<h2><a name="By_Block_Type">Power By Block Type:</a></h2>
+<table class="detail_table">
+<tr>
+<th class="label">Block Type</th>
+<th class="label">Total Power(mW)</th>
+<th class="label">Static Power(mW)</th>
+<th class="label">Average Toggle Rate(millions of transitions/sec)</th>
+</tr>
+<tr>
+<td>Logic</td>
+<td>2.431</td>
+<td>NA</td>
+<td>9.397</td>
+</tr>
+<tr>
+<td>IO</td>
+<td>24.108
+<td>17.511
+<td>8.762
+</tr>
+<tr>
+<td>BSRAM</td>
+<td>65.055
+<td>NA</td>
+<td>NA</td>
+</tr>
+<tr>
+<td>PLL</td>
+<td>21.156
+<td>NA</td>
+<td>NA</td>
+</tr>
+</table>
+<h2><a name="By_Hierarchy">Power By Hierarchy:</a></h2>
+<table class="detail_table">
+<tr>
+<th class="label">Hierarchy Entity</th>
+<th class="label">Total Power(mW)</th>
+<th class="label">Block Dynamic Power(mW)</th>
+</tr>
+<tr>
+<td>top</td>
+<td>88.642</td>
+<td>88.642(88.432)</td>
+<tr>
+<td>top/I2C_MASTER_Top_inst0/</td>
+<td>0.043</td>
+<td>0.043(0.043)</td>
+<tr>
+<td>top/I2C_MASTER_Top_inst0/u_i2c_master/</td>
+<td>0.043</td>
+<td>0.043(0.037)</td>
+<tr>
+<td>top/I2C_MASTER_Top_inst0/u_i2c_master/bit_controller/</td>
+<td>0.024</td>
+<td>0.024(0.000)</td>
+<tr>
+<td>top/I2C_MASTER_Top_inst0/u_i2c_master/byte_controller/</td>
+<td>0.013</td>
+<td>0.013(0.000)</td>
+<tr>
+<td>top/adv7513_iic_init_inst0/</td>
+<td>0.028</td>
+<td>0.028(0.000)</td>
+<tr>
+<td>top/testpattern_inst0/</td>
+<td>0.115</td>
+<td>0.115(0.000)</td>
+<tr>
+<td>top/u_Gowin_PLL/</td>
+<td>9.648</td>
+<td>9.648(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/</td>
+<td>0.435</td>
+<td>0.435(0.435)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/</td>
+<td>0.435</td>
+<td>0.435(0.435)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/</td>
+<td>0.435</td>
+<td>0.435(0.396)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/</td>
+<td>0.265</td>
+<td>0.265(0.264)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_descrambler/</td>
+<td>0.041</td>
+<td>0.041(0.025)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_descrambler/u0_scrambler/</td>
+<td>0.013</td>
+<td>0.013(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_descrambler/u1_scrambler/</td>
+<td>0.012</td>
+<td>0.012(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_err_detect_4byte/</td>
+<td>0.008</td>
+<td>0.008(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_hotplug/</td>
+<td>0.042</td>
+<td>0.042(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_hotplug/cdc_sync/</td>
+<td>0.000</td>
+<td>0.000(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_lane_init_sm_4byte/</td>
+<td>0.033</td>
+<td>0.033(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_scrambler/</td>
+<td>0.039</td>
+<td>0.039(0.025)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_scrambler/u0_scrambler/</td>
+<td>0.013</td>
+<td>0.013(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_scrambler/u1_scrambler/</td>
+<td>0.012</td>
+<td>0.012(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_sym_dec_4byte/</td>
+<td>0.072</td>
+<td>0.072(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/group0[0].u_RoraLink_8B10B_duplex_lane_4byte/u_RoraLink_8B10B_sym_gen_4byte/</td>
+<td>0.029</td>
+<td>0.029(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u0_cdc_sync/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u1_cdc_sync/</td>
+<td>0.000</td>
+<td>0.000(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u2_cdc_sync/</td>
+<td>0.000</td>
+<td>0.000(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_RoraLink_8B10B_rx_stream/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_RoraLink_8B10B_tx_stream/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_global_logic/</td>
+<td>0.062</td>
+<td>0.062(0.062)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_global_logic/u_channel_err_detect/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_global_logic/u_channel_init_sm/</td>
+<td>0.052</td>
+<td>0.052(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_global_logic/u_idle_and_ver_gen/</td>
+<td>0.009</td>
+<td>0.009(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_reset_logic/</td>
+<td>0.003</td>
+<td>0.003(0.002)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_reset_logic/u0_cdc_sync/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_reset_logic/u1_cdc_sync/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_stand_cc_module/</td>
+<td>0.010</td>
+<td>0.010(0.000)</td>
+<tr>
+<td>top/u_SerDes_Top/RoraLink_8B10B_Top_inst/u_RoraLink_8B10B_Core/u_watchdog/</td>
+<td>0.054</td>
+<td>0.054(0.000)</td>
+<tr>
+<td>top/u_demo_ctrl_fsm_v1/</td>
+<td>0.070</td>
+<td>0.070(0.000)</td>
+<tr>
+<td>top/u_fifo_top_rx36x4096/</td>
+<td>26.491</td>
+<td>26.491(26.491)</td>
+<tr>
+<td>top/u_fifo_top_rx36x4096/fifo_inst/</td>
+<td>26.491</td>
+<td>26.491(0.000)</td>
+<tr>
+<td>top/u_fifo_top_tx36x4096/</td>
+<td>30.300</td>
+<td>30.300(30.300)</td>
+<tr>
+<td>top/u_fifo_top_tx36x4096/fifo_inst/</td>
+<td>30.300</td>
+<td>30.300(0.000)</td>
+<tr>
+<td>top/u_osd_menu_overlay_v1/</td>
+<td>0.094</td>
+<td>0.094(0.008)</td>
+<tr>
+<td>top/u_osd_menu_overlay_v1/u_font_rom_8x16_v1/</td>
+<td>0.008</td>
+<td>0.008(0.000)</td>
+<tr>
+<td>top/u_pixel_pll/</td>
+<td>11.543</td>
+<td>11.543(11.543)</td>
+<tr>
+<td>top/u_pixel_pll/u_pll/</td>
+<td>11.508</td>
+<td>11.508(0.000)</td>
+<tr>
+<td>top/u_pixel_pll/u_pll_init/</td>
+<td>0.036</td>
+<td>0.036(0.000)</td>
+<tr>
+<td>top/u_pixel_reset_gen/</td>
+<td>0.025</td>
+<td>0.025(0.000)</td>
+<tr>
+<td>top/u_rx_ctrl_fifo/</td>
+<td>0.643</td>
+<td>0.643(0.000)</td>
+<tr>
+<td>top/u_stream_demux_v1/</td>
+<td>0.011</td>
+<td>0.011(0.000)</td>
+<tr>
+<td>top/u_stream_mux_qos_v1/</td>
+<td>0.038</td>
+<td>0.038(0.000)</td>
+<tr>
+<td>top/u_sys_reset_gen/</td>
+<td>0.027</td>
+<td>0.027(0.000)</td>
+<tr>
+<td>top/u_tx_ctrl_fifo/</td>
+<td>8.432</td>
+<td>8.432(0.000)</td>
+<tr>
+<td>top/u_uart_line_parser_v1/</td>
+<td>0.097</td>
+<td>0.097(0.000)</td>
+<tr>
+<td>top/u_uart_resp_formatter_v1/</td>
+<td>0.291</td>
+<td>0.291(0.000)</td>
+<tr>
+<td>top/u_uart_rx_byte_v1/</td>
+<td>0.021</td>
+<td>0.021(0.000)</td>
+<tr>
+<td>top/u_uart_tx_byte_v1/</td>
+<td>0.020</td>
+<td>0.020(0.000)</td>
+<tr>
+<td>top/u_uart_word_packer_v1/</td>
+<td>0.025</td>
+<td>0.025(0.000)</td>
+<tr>
+<td>top/u_uart_word_unpacker_v1/</td>
+<td>0.022</td>
+<td>0.022(0.000)</td>
+<tr>
+<td>top/u_video_symbol_unpacker_v1/</td>
+<td>0.011</td>
+<td>0.011(0.000)</td>
+</table>
+<h2><a name="By_Clock_Domain">Power By Clock Domain:</a></h2>
+<table class="detail_table">
+<tr>
+<th class="label">Clock Domain</th>
+<th class="label">Clock Frequency(Mhz)</th>
+<th class="label">Total Dynamic Power(mW)</th>
+</tr>
+<tr>
+<td>osc_clk_i</td>
+<td>50.000</td>
+<td>21.265</td>
+</tr>
+<tr>
+<td>sys_clk</td>
+<td>78.125</td>
+<td>39.176</td>
+</tr>
+<tr>
+<td>u_pixel_pll/u_pll/PLL_inst/CLKOUT0.default_gen_clk</td>
+<td>74.250</td>
+<td>28.115</td>
+</tr>
+<tr>
+<td>cfg_clk</td>
+<td>50.000</td>
+<td>0.097</td>
+</tr>
+<tr>
+<td>NO CLOCK DOMAIN</td>
+<td>0.000</td>
+<td>0.000</td>
+</tr>
+</table>
+</div><!-- content -->
+</div><!-- main_wrapper -->
+</body>
+</html>

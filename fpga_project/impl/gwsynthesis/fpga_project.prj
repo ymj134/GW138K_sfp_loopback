@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW5AST-138B" package="FCPBGA676A" speed="2" partNumber="GW5AST-LV138FPG676AC2/I1"/>
+    <FileList>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\adv7513_iic_init.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\apb2local.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\axi_to_ll_reg.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\demo_ctrl_fsm_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\fifo_top\fifo_top.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\fifo_top_rx36x4096\fifo_top_rx36x4096.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\fifo_top_rx565\fifo_top_rx565.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\fifo_top_tx36x4096\fifo_top_tx36x4096.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\font_rom_8x16_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\frame_check.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\frame_gen.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\gowin_pll\gowin_pll.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\gowin_pll_pixel\gowin_pll_pixel.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\gowin_pll_pixel\gowin_pll_pixel_mod.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\i2c_master\i2c_master.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\ll_to_axi_reg.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\local2reg.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\osd_menu_overlay_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\pll_init.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\reset_gen.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\serdes\roralink_8b10b\roralink_8b10b.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\serdes\serdes.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\stream_demux_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\stream_mux_qos_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\sync_fifo_fwft_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\testpattern.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\top.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_cmd_decoder_v2.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_line_parser_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_resp_formatter_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_rx_byte_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_tx_byte_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_word_packer_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\uart_word_unpacker_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\video_symbol_packer_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\video_symbol_unpacker_v1.v" type="verilog"/>
+        <File path="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\src\top.gsc" type="gsc"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="enable_dsrm" value="0"/>
+        <Option type="global_freq" value="100.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="E:\ymj_project\serdes\GW138K_sfp_loopback\fpga_project\impl\gwsynthesis\fpga_project.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="top_module" value="top"/>
+        <Option type="vcc" value="0.9"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>
